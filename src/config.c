@@ -1,0 +1,1 @@
+const char* API_KEY = "sk_test_12345";
